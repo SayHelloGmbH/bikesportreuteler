@@ -1,0 +1,216 @@
+/*-----------------------*/
+/*-- FORM ---------------*/
+/*-----------------------*/
+$form_font              : $font;
+$form_border_color      : $c_p;
+$form_error_color       : $c_red;
+$form_padding           : 20px;
+$label_width_min        : 150px; //if form not listed
+$label_width            : 30%; //if form not listed
+
+$resp_breakpoint        : $grid-small-from;
+
+$message_color          : #008DB5;
+$message_color_error    : $c_red;
+$message_color_success  : #13A565;
+
+.br_form {
+    * { @include box-sizing(border-box); }
+    .form_container {
+        display:block;clear:both;position:relative;
+        @include clearfix();
+        margin-left:-$form_padding;
+        margin-right:-$form_padding;
+        .form_e {
+            width:50%;padding:0px $form_padding;float: left;display: inline-block;
+            &.form_e_small {width:25%;}
+            &.form_e_big {width:75%;}
+            &.form_e_third {width:33%;}
+            &.form_e_twothird {width:66%;}
+            &.form_e_full {width:100%;}
+            @include screen_max($resp_breakpoint) {
+                width:100%;
+                &.form_e_small,
+                &.form_e_big,
+                &.form_e_third,
+                &.form_e_twothird,
+                &.form_e_full {width:100%;}
+            }
+            &.disabled {
+                @include opacity(0.8);
+                label {
+                    font-style: italic;
+                }
+            }
+        }
+    }
+
+    //--------------
+    //-GENERAL------
+    //--------------
+
+    //honeypot
+    input.vtlt_hp {display:none;}
+
+    label,
+    input,
+    select,
+    textarea {
+        display:inline-block;
+        float:left;
+        line-height:3rem;
+        @include transition();
+    }
+
+    input,
+    select,
+    textarea {
+        border:1px solid rgba($form_border_color,0.5);
+        padding:0px 1rem;
+        font-size:1rem;
+        font-family:$form_font;
+        margin-bottom:7px;
+    }
+    textarea {line-height:150% !important;padding:1rem 1rem;}
+
+    //sizes
+    .form_e_small {
+        label,
+        input,
+        select,
+        textarea {
+            line-height:2rem;
+            font-size:0.75rem;
+        }
+        input,
+        select,
+        textarea {
+            padding:0px 0.75rem;
+        }
+    }
+
+    .form_e_big {
+        label,
+        input,
+        select,
+        textarea {
+            line-height:4rem;
+            font-size:1.33rem;
+        }
+        
+        input,
+        select,
+        textarea {
+            padding:0px 1.33rem;
+        }
+    }
+
+    //specials
+    input:focus,
+    select:focus,
+    textarea:focus {
+        border-color:$form_border_color;
+        outline:none;
+    }
+
+    input.error,
+    select.error,
+    textarea.error,
+    input.error:focus,
+    select.error:focus,
+    textarea.error:focus {
+        border-color:$form_error_color;
+    }
+    
+    input:disabled, select:disabled, input.disabled, select.disabled {
+        @include opacity(0.8);
+        cursor: not-allowed;
+    }
+
+    label.error {
+        color:$form_error_color;
+    }
+
+    //resets
+
+    input[type="radio"]{display:inline;width: inherit;margin:0px;margin-right:0.5rem;margin-top:0.9rem;width: 1.2rem;height:1.2rem;}
+    input[type="checkbox"]{display:inline;width: inherit;margin:0px;margin-right:0.5rem;margin-top:0.9rem;width: 1.2rem;height:1.2rem;}
+    
+    //--------------
+    //--GRID--------
+    //--------------
+
+    input,
+    select,
+    textarea {
+        width: calc(100% - #{$label_width});
+        max-width: calc(100% - #{$label_width_min});
+    }
+    label {
+        width: $label_width;
+        min-width: $label_width_min;
+        &.full {
+            width:100%;
+            min-width:100%;
+        }
+    }
+
+    .form_container.form_container_listed {
+        label,
+        input,
+        select,
+        textarea {
+            width: 100%;
+            max-width: 100%;
+        }
+    }
+
+    @include screen_max($resp_breakpoint) {
+        label,
+        input,
+        select,
+        textarea {
+            width: 100%;
+            max-width: 100%;
+        }
+    }
+
+}
+
+// Messages
+p.ajax-response, p.message  {
+    text-align:left !important;padding:0.7rem 1rem;
+    margin-bottom:1rem;
+    background-color:rgba($message_color, 0.2);color:darken($message_color,20%);border:1px solid rgba($message_color, 1);
+    ul {
+        list-style:circle;
+        padding-left:20px !important;
+        margin: 0.5rem 0 !important;
+        li {
+            color:darken($message_color,20%);
+        }
+    }
+    table {
+        width:100%;
+        tr td {color:darken($message_color,20%);}
+    }
+    &.success {
+        background-color:rgba($message_color_success, 0.2);
+        color:darken($message_color_success,20%);
+        border:1px solid rgba($message_color_success, 0.8);
+        ul li, tr td { color:darken($message_color_success,20%);}
+    }
+    &.error {
+        background-color:rgba($message_color_error, 0.1);
+        color:darken($message_color_error,20%);
+        border:1px solid rgba($message_color_error, 0.8);
+        ul li, tr td { color:darken($message_color_error,20%);}
+    }
+}
+
+//Resets
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {-webkit-appearance: none;margin: 0;}
+input[type="number"] {-moz-appearance: textfield;}
+input::-webkit-calendar-picker-indicator{display: none;}
+input[type="date"]::-webkit-input-placeholder{ visibility: hidden !important;}

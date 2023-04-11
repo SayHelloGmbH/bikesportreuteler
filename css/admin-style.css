@@ -1,0 +1,15 @@
+.vtlt_remove_button { font-size: 13px; line-height: 26px; height: 28px; margin: 0; padding: 0 10px 1px; color: #a00; }
+.vtlt_remove_button:hover { color: red; }
+
+ul.vtl_meta_gallery { list-style: none; }
+
+ul.vtl_meta_gallery a { cursor: pointer; }
+
+ul.vtl_meta_gallery li { display: inline-block; margin-right: 10px; }
+
+ul.vtl_meta_gallery li img { width: 100px; height: 100px; }
+
+ul.vtl_meta_gallery li a { display: block; padding: 5px 0px; }
+
+.vtlt_admin_form input[type="text"], .vtlt_admin_form select, .vtlt_admin_form textarea { width: 100%; }
+.vtlt_admin_form textarea { height: 100px; }

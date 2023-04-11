@@ -1,0 +1,554 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: BikesportReuteler 1601\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: Fri Mar 18 2016 08:03:27 GMT+0100 (Central Europe "
+"Standard Time)\n"
+"PO-Revision-Date: Fri Mar 18 2016 08:05:34 GMT+0100 (Central Europe Standard "
+"Time)\n"
+"Last-Translator: nico <nico@vir2al.ch>\n"
+"Language-Team: \n"
+"Language: English\n"
+"Plural-Forms: nplurals=2; plural=n != 1\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-Basepath: .\n"
+"X-Poedit-SearchPath-0: ..\n"
+"X-Poedit-KeywordsList: _:1;gettext:1;dgettext:2;ngettext:1,2;dngettext:2,3;"
+"__:1;_e:1;_c:1;_n:1,2;_n_noop:1,2;_nc:1,2;__ngettext:1,2;__ngettext_noop:1,2;"
+"_x:1,2c;_ex:1,2c;_nx:1,2,4c;_nx_noop:1,2,3c;_n_js:1,2;_nx_js:1,2,3c;"
+"esc_attr__:1;esc_html__:1;esc_attr_e:1;esc_html_e:1;esc_attr_x:1,2c;"
+"esc_html_x:1,2c;comments_number_link:2,3;t:1;st:1;trans:1;transChoice:1,2\n"
+"X-Loco-Target-Locale: en_US\n"
+"X-Generator: Loco - https://localise.biz/"
+
+#: ../footer.php:4
+#, php-format
+msgid "Design & Entwicklung: %s"
+msgstr "Design & Developement: %s"
+
+#: ../footer.php:30
+msgid ""
+"JavaScript ist deaktiviert. Bitte aktivieren Sie JavaScript um alle "
+"Funktionen der Seite nutzen zu können"
+msgstr ""
+
+#: ../footer.php:33
+msgid ""
+"Sie nutzen einen veralteten Browser. Einige Inhalte können daher nicht "
+"richtig angezeigt werden. Bitte updaten Sie Ihren Browser:"
+msgstr ""
+
+#: ../functions.php:6
+msgid "Es ist ein unerwarteter Fehler aufgetreten"
+msgstr ""
+
+#: ../functions.php:18
+msgid "Main Menu"
+msgstr ""
+
+#: ../functions.php:23
+msgid "Quote"
+msgstr ""
+
+#: ../header.php:33
+msgid "Menu"
+msgstr ""
+
+#: ../header.php:66 ../inc/settings.php:92
+msgid "Öffnungszeiten"
+msgstr ""
+
+#: ../header.php:69 ../inc/settings.php:95 ../inc/widgets.php:153
+msgid "Mo-Fr"
+msgstr ""
+
+#: ../header.php:72 ../inc/settings.php:99 ../inc/widgets.php:156
+msgid "Sa"
+msgstr ""
+
+#: ../header.php:75 ../inc/widgets.php:159
+msgid "Oktober-März"
+msgstr ""
+
+#: ../header.php:81 ../inc/settings.php:60
+msgid "Kontakt"
+msgstr ""
+
+#: ../page-home.php:19
+msgid "Facebook News"
+msgstr ""
+
+#: ../page-home.php:40
+msgid "Unsere Topmarken"
+msgstr ""
+
+#: ../page-kontakt.php:18 ../inc/ajax.php:16 ../inc/ajax.php:120 ../inc/ajax.php:
+#: 175
+msgid "Name"
+msgstr ""
+
+#: ../page-kontakt.php:22 ../inc/ajax.php:20 ../inc/ajax.php:120 ../inc/ajax.php:
+#: 175
+msgid "E-Mail"
+msgstr ""
+
+#: ../page-kontakt.php:26 ../inc/ajax.php:24 ../inc/settings.php:63
+msgid "Telefon"
+msgstr ""
+
+#: ../page-kontakt.php:30
+msgid "Betreff"
+msgstr ""
+
+#: ../page-kontakt.php:36 ../inc/ajax.php:175
+msgid "Nachricht"
+msgstr ""
+
+#: ../page-kontakt.php:42 ../inc/ajax.php:37
+msgid "Senden"
+msgstr ""
+
+#: ../inc/ajax.php:12
+msgid "MIETANFRAGE"
+msgstr ""
+
+#: ../inc/ajax.php:30
+msgid "Anfrage*"
+msgstr ""
+
+#: ../inc/ajax.php:120
+msgid "Anfrage"
+msgstr ""
+
+#: ../inc/ajax.php:125 ../inc/ajax.php:180
+#, php-format
+msgid "\"%s\" darf nicht leer sein"
+msgstr ""
+
+#: ../inc/ajax.php:131 ../inc/ajax.php:186
+#, php-format
+msgid "\"%s\" muss eine gültige Email enthalten"
+msgstr ""
+
+#: ../inc/ajax.php:148 ../inc/ajax.php:203
+msgid "Guten Tag"
+msgstr ""
+
+#: ../inc/ajax.php:148
+msgid "hat das eine Mietanfrage erstellt"
+msgstr ""
+
+#: ../inc/ajax.php:161 ../inc/ajax.php:216
+#, php-format
+msgid ""
+"Vielen Dank! Ihre Anfrage wurde an %s versandt. Wir werden Sie so bald wie "
+"möglich kontaktieren."
+msgstr ""
+
+#: ../inc/ajax.php:203
+msgid "hat das Kontaktformular benutzt"
+msgstr ""
+
+#: ../inc/ajax_facebook.php:69
+msgid "via"
+msgstr ""
+
+#: ../inc/ajax_facebook.php:227
+msgid "gerade eben"
+msgstr ""
+
+#: ../inc/ajax_facebook.php:230 ../inc/ajax_facebook.php:238
+msgid "Jahren"
+msgstr ""
+
+#: ../inc/ajax_facebook.php:231 ../inc/ajax_facebook.php:239
+msgid "Monaten"
+msgstr ""
+
+#: ../inc/ajax_facebook.php:232 ../inc/ajax_facebook.php:240
+msgid "Wochen"
+msgstr ""
+
+#: ../inc/ajax_facebook.php:233 ../inc/ajax_facebook.php:241
+msgid "Tagen"
+msgstr ""
+
+#: ../inc/ajax_facebook.php:234 ../inc/ajax_facebook.php:242
+msgid "Stunden"
+msgstr ""
+
+#: ../inc/ajax_facebook.php:235 ../inc/ajax_facebook.php:243
+msgid "Minuten"
+msgstr ""
+
+#: ../inc/ajax_facebook.php:236 ../inc/ajax_facebook.php:244
+msgid "Sekunden"
+msgstr ""
+
+#: ../inc/ajax_facebook.php:238
+msgid "letztes Jahr"
+msgstr ""
+
+#: ../inc/ajax_facebook.php:239
+msgid "letzten Monat"
+msgstr ""
+
+#: ../inc/ajax_facebook.php:240
+msgid "letzte Woche"
+msgstr ""
+
+#: ../inc/ajax_facebook.php:241
+msgid "gestern"
+msgstr ""
+
+#: ../inc/ajax_facebook.php:242
+msgid "vor einer Stunde"
+msgstr ""
+
+#: ../inc/ajax_facebook.php:243
+msgid "vor einer Minute"
+msgstr ""
+
+#: ../inc/ajax_facebook.php:244
+msgid "vor einer Sekunde"
+msgstr ""
+
+#: ../inc/ajax_facebook.php:254
+#, php-format
+msgid "vor %1s %2s"
+msgstr ""
+
+#: ../inc/pt_br_brands.php:6
+msgid "Marken"
+msgstr ""
+
+#: ../inc/pt_br_brands.php:7
+msgid "Marke"
+msgstr ""
+
+#: ../inc/pt_br_brands.php:22
+msgid "Brand Kategorie"
+msgstr ""
+
+#: ../inc/pt_br_vermietung.php:6
+msgid "Rentals"
+msgstr ""
+
+#: ../inc/pt_br_vermietung.php:7
+msgid "Rental"
+msgstr ""
+
+#: ../inc/settings.php:12 ../inc/settings.php:174
+msgid "Allgemein"
+msgstr ""
+
+#: ../inc/settings.php:15
+msgid "SEO Keywords"
+msgstr ""
+
+#: ../inc/settings.php:18
+msgid "SEO Author"
+msgstr ""
+
+#: ../inc/settings.php:25
+msgid "Site Name"
+msgstr ""
+
+#: ../inc/settings.php:28
+msgid "Article Publisher"
+msgstr ""
+
+#: ../inc/settings.php:31
+msgid "Article Author"
+msgstr ""
+
+#: ../inc/settings.php:34
+msgid "FB App ID"
+msgstr ""
+
+#: ../inc/settings.php:37
+msgid "FB Admins"
+msgstr ""
+
+#: ../inc/settings.php:43
+msgid "Site"
+msgstr ""
+
+#: ../inc/settings.php:46
+msgid "Creator"
+msgstr ""
+
+#: ../inc/settings.php:66
+msgid "Fax"
+msgstr ""
+
+#: ../inc/settings.php:69
+msgid "Email"
+msgstr ""
+
+#: ../inc/settings.php:72
+msgid "Anschrift"
+msgstr ""
+
+#: ../inc/settings.php:75
+msgid "Kontaktformular Email"
+msgstr ""
+
+#: ../inc/settings.php:81
+msgid "Lat"
+msgstr ""
+
+#: ../inc/settings.php:84
+msgid "Lang"
+msgstr ""
+
+#: ../inc/settings.php:87
+msgid "Marker"
+msgstr ""
+
+#: ../inc/settings.php:103
+msgid "Winter"
+msgstr ""
+
+#: ../inc/settings.php:109
+msgid "Speziell"
+msgstr ""
+
+#: ../inc/settings.php:116
+msgid "Bilder"
+msgstr ""
+
+#: ../inc/settings.php:119
+msgid "Logo"
+msgstr ""
+
+#: ../inc/settings.php:122
+msgid "Default Header Image"
+msgstr ""
+
+#: ../inc/settings.php:125
+msgid "Footer Image Gallery"
+msgstr ""
+
+#: ../inc/settings.php:128
+msgid "Google Maps Marker"
+msgstr ""
+
+#: ../inc/settings.php:132
+msgid "Facebook Image"
+msgstr ""
+
+#: ../inc/settings.php:137
+msgid "Facebook"
+msgstr ""
+
+#: ../inc/settings.php:140
+msgid "Link"
+msgstr ""
+
+#: ../inc/settings.php:144
+msgid "PageID"
+msgstr ""
+
+#: ../inc/settings.php:148
+msgid "Post Count"
+msgstr ""
+
+#: ../inc/settings.php:152
+msgid "Cachetime"
+msgstr ""
+
+#: ../inc/settings.php:156
+msgid "App ID"
+msgstr ""
+
+#: ../inc/settings.php:160
+msgid "Secret"
+msgstr ""
+
+#: ../inc/settings.php:177
+msgid "Topmarken Term ID"
+msgstr ""
+
+#: ../inc/settings.php:182
+msgid "Post Types"
+msgstr ""
+
+#: ../inc/settings.php:190
+msgid "Archiv ID"
+msgstr ""
+
+#: ../inc/settings.php:192
+msgid "Select.."
+msgstr ""
+
+#: ../inc/shortcodes.php:61
+msgid "Miete mich"
+msgstr ""
+
+#: ../inc/shortcodes.php:63
+msgid "Preisliste"
+msgstr ""
+
+#: ../inc/widgets.php:12
+msgid "vtl Home Widget"
+msgstr ""
+
+#: ../inc/widgets.php:13
+msgid "Diese Widget kann drei Mal in die \"Home Angebot\"-Sidebar eingebunden werden."
+msgstr ""
+
+#: ../inc/widgets.php:27
+msgid "mehr lesen"
+msgstr ""
+
+#: ../inc/widgets.php:35 ../inc/widgets.php:115 ../inc/widgets.php:173
+msgid "Titel"
+msgstr ""
+
+#: ../inc/widgets.php:36
+msgid "description"
+msgstr ""
+
+#: ../inc/widgets.php:37
+msgid "link"
+msgstr ""
+
+#: ../inc/widgets.php:38
+msgid "icon"
+msgstr ""
+
+#: ../inc/widgets.php:41 ../inc/widgets.php:118 ../inc/widgets.php:176
+msgid "Title:"
+msgstr ""
+
+#: ../inc/widgets.php:43
+msgid "Link:"
+msgstr ""
+
+#: ../inc/widgets.php:45
+msgid "Beschreibung:"
+msgstr ""
+
+#: ../inc/widgets.php:47
+msgid "Image ID:"
+msgstr ""
+
+#: ../inc/widgets.php:70
+msgid "vtl Kontakt"
+msgstr ""
+
+#: ../inc/widgets.php:71
+msgid "Diese Widget gibt die Kontakinformationen aus."
+msgstr ""
+
+#: ../inc/widgets.php:137
+msgid "vtl Öffnungszeiten"
+msgstr ""
+
+#: ../inc/widgets.php:138
+msgid "Diese Widget gibt die Öffnungszeiten aus."
+msgstr ""
+
+#: ../vtl_theme/actions_posttypes.php:9
+msgid "Check if is archive"
+msgstr ""
+
+#: ../vtl_theme/actions_posttypes.php:31
+#, php-format
+msgid "Diese Seite dient als Archiv für \"%1s\". Der Slug sollte deshalb \"%2s\" sein"
+msgstr ""
+
+#: ../vtl_theme/actions_posttypes.php:33
+#, php-format
+msgid "Du bearbeitest gerade die Seite, die als Übersicht über \"%s\" definiert wurde."
+msgstr ""
+
+#: ../vtl_theme/funcs_errorlog.php:36 ../vtl_theme/inc_errorlog.php:62
+msgid "ErrorCode"
+msgstr ""
+
+#: ../vtl_theme/inc_errorlog.php:20 ../vtl_theme/inc_errorlog.php:20 ..
+#: /vtl_theme/inc_errorlog.php:29
+msgid "Error Log"
+msgstr ""
+
+#: ../vtl_theme/inc_errorlog.php:33
+msgid "Zeitraum"
+msgstr ""
+
+#: ../vtl_theme/inc_errorlog.php:46
+msgid "Einträge pro Seite"
+msgstr ""
+
+#: ../vtl_theme/inc_errorlog.php:52
+msgid "Seite"
+msgstr ""
+
+#: ../vtl_theme/inc_errorlog.php:63
+msgid "Datum"
+msgstr ""
+
+#: ../vtl_theme/inc_errorlog.php:64
+msgid "ip"
+msgstr ""
+
+#: ../vtl_theme/inc_errorlog.php:65
+msgid "user_ID"
+msgstr ""
+
+#: ../vtl_theme/inc_errorlog.php:83
+msgid "laden.."
+msgstr ""
+
+#: ../vtl_theme/inc_errorlog.php:128
+msgid "Server Settings"
+msgstr ""
+
+#: ../vtl_theme/inc_errorlog.php:170
+msgid "Einstellung"
+msgstr ""
+
+#: ../vtl_theme/inc_errorlog.php:171
+msgid "Optimal"
+msgstr ""
+
+#: ../vtl_theme/inc_errorlog.php:172
+msgid "Wert"
+msgstr ""
+
+#: ../vtl_theme/inc_errorlog.php:228
+msgid "Zu diesen Kriterien wurden keine Logs gefunden"
+msgstr ""
+
+#: ../vtl_theme/inc_errorlog.php:239
+msgid "Fehler anzeigen"
+msgstr ""
+
+#: ../vtl_theme/inc_vtlsupport.php:27
+#, php-format
+msgid "Diese Webseite wurde von %s entwickelt."
+msgstr ""
+
+#: ../vtl_theme/inc_vtlsupport.php:31
+msgid "Eine ausführliche Dokumentation zur Verwaltung befindet sich hier:"
+msgstr ""
+
+#. Name of the theme
+msgid "BikesportReuteler 1601"
+msgstr ""
+
+#. Description of the theme
+msgid "-"
+msgstr ""
+
+#. Author of the theme
+msgid "Nico Martin"
+msgstr ""
+
+#. Author URI of the theme
+msgid "http://vir2al.ch"
+msgstr ""

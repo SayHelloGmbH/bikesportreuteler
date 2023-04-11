@@ -1,0 +1,149 @@
+// MIXINS
+// -------------------------
+
+@mixin fa-icon-rotate($degrees, $rotation) {
+  filter: progid:DXImageTransform.Microsoft.BasicImage(rotation=#{$rotation});
+  -webkit-transform: rotate($degrees);
+      -ms-transform: rotate($degrees);
+          transform: rotate($degrees);
+}
+
+@mixin fa-icon-flip($horiz, $vert, $rotation) {
+  filter: progid:DXImageTransform.Microsoft.BasicImage(rotation=#{$rotation});
+  -webkit-transform: scale($horiz, $vert);
+      -ms-transform: scale($horiz, $vert);
+          transform: scale($horiz, $vert);
+}
+
+// FONTS
+// -------------------------
+
+@font-face {
+	font-family: 'FontAwesome';
+	src: url('fonts/fontawesome-webfont.eot?v=4.3.0');
+	src: url('fonts/fontawesome-webfont.eot?#iefix&v=4.3.0') format('embedded-opentype'), 
+		url('fonts/fontawesome-webfont.woff2?v=4.3.0') format('woff2'), 
+		url('fonts/fontawesome-webfont.woff?v=4.3.0') format('woff'), 
+		url('fonts/fontawesome-webfont.ttf?v=4.3.0') format('truetype'), 
+		url('fonts/fontawesome-webfont.svg?v=4.3.0#fontawesomeregular') format('svg');
+	font-weight: normal;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: "vtl-1508";
+	src:url("fonts/vtl-1508.eot");
+	src:url("fonts/vtl-1508.eot?#iefix") format("embedded-opentype"),
+		url("fonts/vtl-1508.woff") format("woff"),
+		url("fonts/vtl-1508.ttf") format("truetype"),
+		url("fonts/vtl-1508.svg#vtl-1508") format("svg");
+	font-weight: normal;
+	font-style: normal;
+}
+
+// SETUP ICONS
+// -------------------------
+
+.fa {font: normal normal normal 14px/1 FontAwesome;}
+.vicon {font: normal normal normal 14px/1 "vtl-1508";}
+
+.vicon, .fa {
+	display: inline-block;
+	font-size:1em;
+	text-rendering: auto;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	transform: translate(0, 0);
+}
+
+// LOOP PREFIXES
+// -------------------------
+
+$icon-prefixes: "fa" "vicon";
+@each $pf in $icon-prefixes {
+
+	// Icon Sizes
+	// -------------------------
+
+	/* makes the font 33% larger relative to the icon container */
+	.#{$pf}-lg {
+		font-size: (4em / 3);
+		line-height: (3em / 4);
+		vertical-align: -15%;
+	}
+	.#{$pf}-2x { font-size: 2em; }
+	.#{$pf}-3x { font-size: 3em; }
+	.#{$pf}-4x { font-size: 4em; }
+	.#{$pf}-5x { font-size: 5em; }
+
+	// Fixed Width Icons
+	// -------------------------
+
+	.#{$pf}-fw {
+		width: (18em / 14);
+		text-align: center;
+	}
+
+	// Spinning Icons
+	// --------------------------
+
+	.#{$pf}-spin {
+		-webkit-animation: fa-spin 2s infinite linear;
+		animation: fa-spin 2s infinite linear;
+	}
+
+	.#{$pf}-pulse {
+		-webkit-animation: fa-spin 1s infinite steps(8);
+		animation: fa-spin 1s infinite steps(8);
+	}
+
+	// Rotated & Flipped Icons
+	// -------------------------
+
+	.#{$pf}-rotate-90  { @include fa-icon-rotate(90deg, 1);  }
+	.#{$pf}-rotate-180 { @include fa-icon-rotate(180deg, 2); }
+	.#{$pf}-rotate-270 { @include fa-icon-rotate(270deg, 3); }
+
+	.#{$pf}-flip-horizontal { @include fa-icon-flip(-1, 1, 0); }
+	.#{$pf}-flip-vertical   { @include fa-icon-flip(1, -1, 2); }
+
+	// Hook for IE8-9
+	// -------------------------
+
+	:root .#{$pf}-rotate-90,
+	:root .#{$pf}-rotate-180,
+	:root .#{$pf}-rotate-270,
+	:root .#{$pf}-flip-horizontal,
+	:root .#{$pf}-flip-vertical {
+		filter: none;
+	}
+
+}
+
+// KEYFRAMES
+// -------------------------
+
+@-webkit-keyframes fa-spin {
+	0% {
+		-webkit-transform: rotate(0deg);
+		transform: rotate(0deg);
+	}
+	100% {
+		-webkit-transform: rotate(359deg);
+		transform: rotate(359deg);
+	}
+}
+
+@keyframes fa-spin {
+	0% {
+		-webkit-transform: rotate(0deg);
+		transform: rotate(0deg);
+	}
+	100% {
+		-webkit-transform: rotate(359deg);
+		transform: rotate(359deg);
+	}
+}
+
+@import 'fa';
+@import 'vicon';

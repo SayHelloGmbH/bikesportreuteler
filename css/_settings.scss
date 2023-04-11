@@ -1,0 +1,58 @@
+// FONTS
+$font   :   'Lato', sans-serif;
+$font_2 :  	'Roboto Condensed', sans-serif;
+
+// COLORS
+$c_p          	: #363636;
+$c_p_dark     	: #121212;
+
+$c_gray_light 	: #ebebeb;
+$c_gray 		: #939393;
+$c_gray_dark	: #343434;
+
+$c_bkg 			: #F6F7FB;
+$c_border		: #E1E1E4;
+
+$c_orange		: #E67817;
+$c_red			: #D22B22;
+
+// DEFAULTS
+$default-transition-property : all;  
+$default-transition-duration : 300ms;
+$default-transition-function : null;
+$default-transition-delay    : false;
+
+// GRID SETTINGS
+
+// space
+$grid-space-x		: 2.5rem;
+$grid-space-y-top	: 0px;
+$grid-space-y-bot	: 0px;
+
+$grid-small-from	: sm;
+
+$tab_padding        : ($grid-space-x/2);
+$tab_padding_bottom : $grid-space-x;
+
+$grid-columns		: 12;
+
+// breakpoints
+$grid-breakpoints: (
+	xs: 0,
+	sm: 550px,
+	md: 768px,
+	lg: 992px,
+	xl: 1200px
+) !default;
+
+// INCLUDES
+* {@include box-sizing(border-box);}
+*:before, *:after {@include box-sizing(border-box);}
+
+@import "sass/mixins/screen";
+
+@import "sass/mixins/breakpoints";
+@import "sass/mixins/grid";
+@import "sass/grid";
+@import "sass/normalize";
+@import "sass/hidden";

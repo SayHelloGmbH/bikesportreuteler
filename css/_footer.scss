@@ -1,0 +1,30 @@
+section#footer {
+	text-align:center;
+	margin-top:-1px;
+	background-color:transparent;
+	img {
+		height:60px !important;
+		width:auto !important;
+		position: relative;z-index:800;
+		margin-bottom:-3px; 
+	}
+	p.copyright {
+		background-color: $c_orange;
+		font-size: 14px;
+		color: #fff;
+		padding:15px 0px;
+		a {
+			color:#fff;
+			font-weight: 400;
+		}
+	}
+}
+
+section#footer_gallery {
+	background-color:transparent;
+}
+@include screen_max(md){
+	section#footer_gallery {
+		display:none;
+	}
+}

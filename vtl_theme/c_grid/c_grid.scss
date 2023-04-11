@@ -1,0 +1,35 @@
+@import "compass/css3";
+@import "compass/support";
+
+$padding 	: 10px;
+$breakpoint : 768px;
+
+.c_grid_container, .c_grid {
+	@include box-sizing(border-box);
+}
+
+.c_grid_container {
+	&:after {content:'';clear:both;display: block;}
+	margin-right: -$padding;
+	margin-left: -$padding;
+}
+
+.c_grid {
+	padding: 0px $padding;
+	float: left;
+
+	&.one {			width:100%;}
+
+	&.one_half {	width:50%;}
+	
+	&.one_third {	width:33.33%;}
+	&.two_third {	width:66.66%;}
+
+	&.one_fourth {	width:25%;}
+	&.three_fourth {width:75%;}
+
+	@media (max-width:$breakpoint) {
+		width:100% !important;
+	}
+
+}

@@ -1,0 +1,38 @@
+@each $bp in map-keys($grid-breakpoints) {
+	.hidden-#{$bp}-up {
+		@include screen_min($bp) {
+			display: none !important;
+		}
+	}
+	.hidden-#{$bp}-down {
+		@include screen_max($bp) {
+			display: none !important;
+		}
+	}
+	.hidden-#{$bp} {
+		@include screen($bp) {
+			display: none !important;
+		}
+	}
+}
+
+@each $bp in map-keys($grid-breakpoints) {
+	.visible-#{$bp}-up {
+		display: none !important;
+		@include screen_min($bp) {
+			display: block !important;
+		}
+	}
+	.visible-#{$bp}-down {
+		display: none !important;
+		@include screen_max($bp) {
+			display: block !important;
+		}
+	}
+	.visible-#{$bp} {
+		display: none !important;
+		@include screen($bp) {
+			display: block !important;
+		}
+	}
+}

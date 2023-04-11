@@ -1,0 +1,4 @@
+[03-Oct-2018 12:14:27 Europe/Zurich] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/bikespo2/public_html/wp-content/themes/BikesportReuteler/index.php:1
+Stack trace:
+#0 {main}
+  thrown in /home/bikespo2/public_html/wp-content/themes/BikesportReuteler/index.php on line 1

@@ -1,0 +1,312 @@
+@font-face {
+font-family: "vtl-1508";
+src:url("fonts/vtl-1508.eot");
+src:url("fonts/vtl-1508.eot?#iefix") format("embedded-opentype"),
+  url("fonts/vtl-1508.woff") format("woff"),
+  url("fonts/vtl-1508.ttf") format("truetype"),
+  url("fonts/vtl-1508.svg#vtl-1508") format("svg");
+font-weight: normal;
+font-style: normal;
+
+}
+
+.vicon {
+  display: inline-block;
+  font: normal normal normal 14px/1 "vtl-1508";
+  font-size: inherit;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transform: translate(0, 0);
+}
+/* makes the font 33% larger relative to the icon container */
+.vicon-lg {
+  font-size: 1.33333333em;
+  line-height: 0.75em;
+  vertical-align: -15%;
+}
+.vicon-2x {
+  font-size: 2em;
+}
+.vicon-3x {
+  font-size: 3em;
+}
+.vicon-4x {
+  font-size: 4em;
+}
+.vicon-5x {
+  font-size: 5em;
+}
+.vicon-fw {
+  width: 1.28571429em;
+  text-align: center;
+}
+.vicon-ul {
+  padding-left: 0;
+  margin-left: 2.14285714em;
+  list-style-type: none;
+}
+.vicon-ul > li {
+  position: relative;
+}
+.vicon-li {
+  position: absolute;
+  left: -2.14285714em;
+  width: 2.14285714em;
+  top: 0.14285714em;
+  text-align: center;
+}
+.vicon-li.vicon-lg {
+  left: -1.85714286em;
+}
+.vicon-border {
+  padding: .2em .25em .15em;
+  border: solid 0.08em #eeeeee;
+  border-radius: .1em;
+}
+.pull-right {
+  float: right;
+}
+.pull-left {
+  float: left;
+}
+.vicon.pull-left {
+  margin-right: .3em;
+}
+.vicon.pull-right {
+  margin-left: .3em;
+}
+.vicon-spin {
+  -webkit-animation: fa-spin 2s infinite linear;
+  animation: fa-spin 2s infinite linear;
+}
+.vicon-pulse {
+  -webkit-animation: fa-spin 1s infinite steps(8);
+  animation: fa-spin 1s infinite steps(8);
+}
+@-webkit-keyframes fa-spin {
+  0% {
+    -webkit-transform: rotate(0deg);
+    transform: rotate(0deg);
+  }
+  100% {
+    -webkit-transform: rotate(359deg);
+    transform: rotate(359deg);
+  }
+}
+@keyframes fa-spin {
+  0% {
+    -webkit-transform: rotate(0deg);
+    transform: rotate(0deg);
+  }
+  100% {
+    -webkit-transform: rotate(359deg);
+    transform: rotate(359deg);
+  }
+}
+.vicon-rotate-90 {
+  filter: progid:DXImageTransform.Microsoft.BasicImage(rotation=1);
+  -webkit-transform: rotate(90deg);
+  -ms-transform: rotate(90deg);
+  transform: rotate(90deg);
+}
+.vicon-rotate-180 {
+  filter: progid:DXImageTransform.Microsoft.BasicImage(rotation=2);
+  -webkit-transform: rotate(180deg);
+  -ms-transform: rotate(180deg);
+  transform: rotate(180deg);
+}
+.vicon-rotate-270 {
+  filter: progid:DXImageTransform.Microsoft.BasicImage(rotation=3);
+  -webkit-transform: rotate(270deg);
+  -ms-transform: rotate(270deg);
+  transform: rotate(270deg);
+}
+.vicon-flip-horizontal {
+  filter: progid:DXImageTransform.Microsoft.BasicImage(rotation=0, mirror=1);
+  -webkit-transform: scale(-1, 1);
+  -ms-transform: scale(-1, 1);
+  transform: scale(-1, 1);
+}
+.vicon-flip-vertical {
+  filter: progid:DXImageTransform.Microsoft.BasicImage(rotation=2, mirror=1);
+  -webkit-transform: scale(1, -1);
+  -ms-transform: scale(1, -1);
+  transform: scale(1, -1);
+}
+:root .vicon-rotate-90,
+:root .vicon-rotate-180,
+:root .vicon-rotate-270,
+:root .vicon-flip-horizontal,
+:root .vicon-flip-vertical {
+  filter: none;
+}
+.vicon-stack {
+  position: relative;
+  display: inline-block;
+  width: 2em;
+  height: 2em;
+  line-height: 2em;
+  vertical-align: middle;
+}
+.vicon-stack-1x,
+.vicon-stack-2x {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  text-align: center;
+}
+.vicon-stack-1x {
+  line-height: inherit;
+}
+.vicon-stack-2x {
+  font-size: 2em;
+}
+.vicon-inverse {
+  color: #ffffff;
+}
+
+
+@-webkit-keyframes vicon-spin {
+    0% {
+        -webkit-transform: rotate(0deg);
+        transform: rotate(0deg);
+    }
+    100% {
+        -webkit-transform: rotate(359deg);
+        transform: rotate(359deg);
+    }
+}
+@keyframes vicon-spin {
+    0% {
+        -webkit-transform: rotate(0deg);
+        transform: rotate(0deg);
+    }
+    100% {
+        -webkit-transform: rotate(359deg);
+        transform: rotate(359deg);
+    }
+}
+
+.vicon-adress:before {
+  content: "a";
+}
+.vicon-angle-brackets:before {
+  content: "b";
+}
+.vicon-arrow-down:before {
+  content: "c";
+}
+.vicon-arrow-left:before {
+  content: "d";
+}
+.vicon-arrow-down-2:before {
+  content: "e";
+}
+.vicon-arrow-left-2:before {
+  content: "f";
+}
+.vicon-arrow-right:before {
+  content: "g";
+}
+.vicon-arrow-right-2:before {
+  content: "h";
+}
+.vicon-arrow-up:before {
+  content: "i";
+}
+.vicon-arrow-up-2:before {
+  content: "j";
+}
+.vicon-at-sign:before {
+  content: "k";
+}
+.vicon-cog:before {
+  content: "l";
+}
+.vicon-cog-double:before {
+  content: "m";
+}
+.vicon-logo-google-plus:before {
+  content: "n";
+}
+.vicon-send:before {
+  content: "o";
+}
+.vicon-phone:before {
+  content: "p";
+}
+.vicon-person:before {
+  content: "q";
+}
+.vicon-pencil-3:before {
+  content: "r";
+}
+.vicon-logo-youtube-clip:before {
+  content: "s";
+}
+.vicon-logo-vimeo:before {
+  content: "t";
+}
+.vicon-logo-twitter-bird:before {
+  content: "u";
+}
+.vicon-logo-twitter:before {
+  content: "v";
+}
+.vicon-logo-skype:before {
+  content: "w";
+}
+.vicon-logo-linkedin:before {
+  content: "x";
+}
+.vicon-logo-google-plus-1:before {
+  content: "y";
+}
+.vicon-default:before {
+  content: "z";
+}
+.vicon-design-mug:before {
+  content: "A";
+}
+.vicon-email:before {
+  content: "B";
+}
+.vicon-globe-1:before {
+  content: "C";
+}
+.vicon-globe-2:before {
+  content: "D";
+}
+.vicon-graph:before {
+  content: "E";
+}
+.vicon-layers:before {
+  content: "F";
+}
+.vicon-loading:before {
+  content: "G";
+}
+.vicon-logo-behance:before {
+  content: "H";
+}
+.vicon-logo-dribbble:before {
+  content: "I";
+}
+.vicon-logo-facebook:before {
+  content: "J";
+}
+.vicon-logo-flickr:before {
+  content: "K";
+}
+.vicon-service:before {
+  content: "L";
+}
+.vicon-view:before {
+  content: "M";
+}
+.vicon-vir2al:before {
+  content: "N";
+}
+
+
