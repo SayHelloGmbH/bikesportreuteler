@@ -52,6 +52,8 @@ function vtl_theme_setup(){
         
         wp_enqueue_style( 'vtl-c-grid',  get_template_directory_uri() . '/vtl_theme/c_grid/c_grid.css');
         wp_enqueue_style( 'reset_style', get_template_directory_uri() . '/vtl_theme/assets/reset.css');
+        
+        wp_enqueue_style( 'bikesportreuteler-2023-gallery', get_template_directory_uri() . '/css2023/gallery.css');
     }
 
     add_action( 'admin_enqueue_scripts', 'vtl_theme_admin_style' );
@@ -94,7 +96,3 @@ function vtl_theme_setup(){
     add_action('wp_dashboard_setup', 'vtlt_sup_dbw_func' );
     
 }
-
-
-
-?>

@@ -1,0 +1,27 @@
+.gallery__inner {
+    display: grid;
+    gap: .25rem;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.gallery__inner a {
+    display: block;
+}
+
+.gallery__inner img {
+    width: 100%;
+    height: auto;
+    vertical-align: middle;
+}
+
+@media (min-width: 30em) {
+    .gallery__inner {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (min-width: 48em) {
+    .gallery__inner {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
