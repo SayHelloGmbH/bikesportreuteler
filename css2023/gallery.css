@@ -25,3 +25,30 @@
         grid-template-columns: repeat(4, 1fr);
     }
 }
+
+.c-article__content ul {
+    padding: 0 0 0 1em;
+    line-height: 170%;
+    -webkit-font-smoothing: antialiased;
+    color: #363636;
+    font-weight: 400;
+}
+
+.c-article__content h2:not(:first-child),
+.c-article__content h3:not(:first-child),
+.c-article__content h4:not(:first-child),
+.c-article__content h5:not(:first-child),
+.c-article__content h6:not(:first-child)
+{
+    margin-top: 2rem;
+}
+
+.c-article__content li a {
+    position: relative;
+    color: #363636;
+    font-weight: 600;
+}
+
+.c_grid_container ul {
+    margin-bottom: 1em;
+}
