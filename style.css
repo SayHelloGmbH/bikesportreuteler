@@ -1,11 +1,11 @@
 /*
 Theme Name: BikesportReuteler 1601
 Description: -
-Version: 1.2.0
+Version: 1.2.1
 Author: Say Hello GmbH
 Author URI: https://sayhello.ch
 License: hello@sayhello.ch
 Text Domain: brf
 */
 
-@import url("style-components.css");
+@import url("style-components.css?ver=1.2.1");
