@@ -118,7 +118,6 @@
 			<div id="main" class="container">
 				<div id="main" class="row">
 
-					<div class="col-xl-4 col-xl-push-8 col-lg-5 col-lg-push-7 col-md-6 col-md-push-3 col-sm-12 col-xs-12">
 					<div class="col-xl-8 col-lg-7 col-md-6 col-sm-12 col-xs-12">
 						<div class="inner" style="margin-block:2.5rem;">
 							<h1>Bikesport Reuteler</h1>
@@ -126,23 +125,38 @@
 						</div>
 					</div>
 
+					<div class="col-xl-4 col-lg-5 col-md-6 col-sm-12 col-xs-12">
+
+						
 						<div class="tab front">
 
 							<h2><?php _e('Öffnungszeiten', dm); ?></h2>
 
 							<table>
 
+							<?php
+							$open_normal_days = trim(get_option(dm . '_open_normal_days'));
+							$open_normal = trim(get_option(dm . '_open_normal')); 
+
+							if(!empty($open_normal_days) && !empty($open_normal)):
+								?>
+
 								<tr>
 
 									<td>
-										<p><b><?php echo get_option(dm . '_open_normal_days'); ?>:</b></p>
+										<p><b><?php echo $open_normal_days; ?>:</b></p>
 									</td>
 
 									<td>
-										<p><?php echo get_option(dm . '_open_normal'); ?></p>
+										<p><?php echo $open_normal; ?></p>
 									</td>
 
 								</tr>
+								<?php
+								endif;
+								$oe_sa = trim(get_option(dm . '_open_sa'));
+								if(!empty($oe_sa)):
+									?>
 								<tr>
 
 									<td>
@@ -150,10 +164,12 @@
 									</td>
 
 									<td>
-										<p><?php echo get_option(dm . '_open_sa'); ?></p>
+										<p><?php echo $oe_sa; ?></p>
 									</td>
 
-								</tr><?php if (get_option(dm . '_open_special_de') != '') { ?>
+								</tr>
+								<?php endif; ?>
+								<?php if (get_option(dm . '_open_special_de') != '') { ?>
 									<tr>
 
 										<td colspan="42">
