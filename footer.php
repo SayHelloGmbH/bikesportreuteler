@@ -5,17 +5,16 @@
     </footer>
 </section>
 <section id="footer_gallery"></section>
-<script type="text/javascript">
-    <?php
-    $images = explode(',', get_option(dm . '_footer_img_gal', ''));
-    foreach ($images as $i) {
-        if ($i == '') {
-            continue;
-        }
-        $urls[] = '"' . wp_get_attachment_image_src($i, 'full')[0] . '"';
+<?php
+$urls = array();
+foreach (explode(',', get_option(dm . '_footer_img_gal', '')) as $i) {
+    $image = $i == '' ? false : wp_get_attachment_image_src($i, 'full');
+    if ($image) {
+        $urls[] = '"' . $image[0] . '"';
     }
-    ?>
-
+}
+if (!empty($urls)) { ?>
+<script type="text/javascript">
     $(function() {
         $('#footer_gallery').bkgimageslider({
             images: [<?php echo implode(',', $urls); ?>],
@@ -24,6 +23,7 @@
         });
     });
 </script>
+<?php } ?>
 
 <?php wp_footer(); ?>
 
