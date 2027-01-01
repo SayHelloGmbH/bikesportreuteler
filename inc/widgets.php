@@ -187,8 +187,12 @@ class br_side_oeffnungszeiten extends WP_Widget
 		echo $args['before_title'] . $title . $args['after_title'];
 
 		echo '<div class="br_side_kontakt_widget">';
+
+		$open_normal_days = trim(get_option(dm . '_open_normal_days'));
+		$open_normal = trim(get_option(dm . '_open_normal')); 
 	?>
 		<table>
+			<?php if(!empty($open_normal_days) && !empty($open_normal)): ?>
 			<tr>
 				<td>
 					<p><b><?php echo get_option(dm . '_open_normal_days'); ?>:</b></p>
@@ -197,14 +201,21 @@ class br_side_oeffnungszeiten extends WP_Widget
 					<p><?php echo get_option(dm . '_open_normal'); ?></p>
 				</td>
 			</tr>
+			<?php endif; ?>
+			<?php
+				$oe_sa = trim(get_option(dm . '_open_sa'));
+				if(!empty($oe_sa)):
+			?>
 			<tr>
 				<td>
 					<p><b><?php _e('Sa', dmf); ?>:</b></p>
 				</td>
 				<td>
-					<p><?php echo get_option(dm . '_open_sa'); ?></p>
+					<p><?php echo $oe_sa; ?></p>
 				</td>
-			</tr><?php if (get_option(dm . '_open_winter_de') != '') { ?>
+			</tr>
+			<?php endif; ?>
+			<?php if (get_option(dm . '_open_winter_de') != '') { ?>
 				<tr>
 					<td>
 						<p><b><?php _e('Oktober-März', dmf); ?>:</b></p>
