@@ -111,7 +111,8 @@
 		</header>
 
 	</section>
-	<section id="spacer-image" style="background-image:url('<?php echo wp_get_attachment_image_src(get_option(dm . '_header_img'), $size = 'org_small')[0]; ?>');" <?php echo vtlt_load_data_bkg_imgs('org', get_option(dm . '_header_img'), 'window'); ?>>
+	<?php $header_img = wp_get_attachment_image_src(get_option(dm . '_header_img'), 'org_small'); ?>
+	<section id="spacer-image" <?php if ($header_img) { ?>style="background-image:url('<?php echo $header_img[0]; ?>');" <?php echo vtlt_load_data_bkg_imgs('org', get_option(dm . '_header_img'), 'window'); ?><?php } else { ?>class="no-image"<?php } ?>>
 
 		<?php if (is_front_page()) { ?>
 
