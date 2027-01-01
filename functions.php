@@ -76,7 +76,7 @@ function vtl_custom_setup(){
 
     include('inc/widgets.php');
     //register_sidebar(array('name' => 'Home Angebot','id'=> 'home_angebot','before_widget' => '<div class="col-md-4 col-xs-12"><div class="front_angebot tab">','after_widget' => '</div></div>','before_title' => '<h3>','after_title' => '</h3>'));
-    register_sidebar(array('name' => 'General Sidebar','id'=> 'general_side','before_widget' => '','after_widget' => '</div>','before_title' => '<h3>','after_title' => '</h3><div class="tab">'));
+    register_sidebar(array('name' => 'General Sidebar','id'=> 'general_side','before_widget' => '<div class="sidebar__widget">','after_widget' => '</div>','before_title' => '<h3>','after_title' => '</h3>'));
     add_action( 'widgets_init', 'br_register_widgets' );
     
     add_action( 'wp_enqueue_scripts', 'vtlt_scripts' );
@@ -91,7 +91,7 @@ function vtl_custom_setup(){
         wp_enqueue_script( 'jquery-fancybox', get_template_directory_uri() . '/plugins/fancybox/jquery.fancybox.js', array('jquery'), '3.0.0', true );
         wp_enqueue_script( 'jquery-bkgimgslider', get_template_directory_uri() . '/plugins/bkgimgslider/jquery.bkgimgslider.js', array('jquery'), '1.0.0', true );
         
-        wp_enqueue_style( 'theme_style', get_template_directory_uri() . '/style.css', array('icons','fonts'));
+        wp_enqueue_style( 'theme_style', get_template_directory_uri() . '/style.css', array('icons','fonts'), wp_get_theme()->get('Version'));
         wp_enqueue_style( 'fonts', get_template_directory_uri() . '/css/fonts.css' ,1);        
         wp_enqueue_style( 'icons', get_template_directory_uri() . '/css/icons/icons.css' ,1);
         wp_enqueue_style( 'css-fancybox', get_template_directory_uri() . '/plugins/fancybox/jquery.fancybox.css' );
