@@ -75,7 +75,7 @@ function vtl_custom_setup(){
     add_action( 'wp_ajax_nopriv_br_get_fb_news', 'br_get_fb_news_func' ); 
 
     include('inc/widgets.php');
-    register_sidebar(array('name' => 'Home Angebot','id'=> 'home_angebot','before_widget' => '<div class="col-md-4 col-xs-12"><div class="front_angebot tab">','after_widget' => '</div></div>','before_title' => '<h3>','after_title' => '</h3>'));
+    //register_sidebar(array('name' => 'Home Angebot','id'=> 'home_angebot','before_widget' => '<div class="col-md-4 col-xs-12"><div class="front_angebot tab">','after_widget' => '</div></div>','before_title' => '<h3>','after_title' => '</h3>'));
     register_sidebar(array('name' => 'General Sidebar','id'=> 'general_side','before_widget' => '','after_widget' => '</div>','before_title' => '<h3>','after_title' => '</h3><div class="tab">'));
     add_action( 'widgets_init', 'br_register_widgets' );
     
