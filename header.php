@@ -119,6 +119,12 @@
 				<div id="main" class="row">
 
 					<div class="col-xl-4 col-xl-push-8 col-lg-5 col-lg-push-7 col-md-6 col-md-push-3 col-sm-12 col-xs-12">
+					<div class="col-xl-8 col-lg-7 col-md-6 col-sm-12 col-xs-12">
+						<div class="inner" style="margin-block:2.5rem;">
+							<h1>Bikesport Reuteler</h1>
+							<?php the_content();?>
+						</div>
+					</div>
 
 						<div class="tab front">
 
