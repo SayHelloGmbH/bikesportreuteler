@@ -118,7 +118,9 @@
 	$lat = get_option(dm.'_gmaps_lat');
 	$long = get_option(dm.'_gmaps_lang');
 	$marker = get_option(dm.'_gmaps_marker');
-	if($lat!='' && $long!=''){
+	$show_map = false;
+	
+	if($show_map && $lat!='' && $long!=''){
 		$geodata = $lat.','.$long;
 ?>
 	<section class="googleMap">
